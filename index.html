@@ -64,6 +64,14 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
 #s5{height:100vh;height:100svh;background:radial-gradient(90% 85% at 50% 45%,#FFFFFF 0%,#FFF3F1 50%,#FFDCD8 100%)}
 #s5 .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;text-align:center;gap:1.4vh;padding-bottom:22px}
 #s5 h2{font-size:clamp(2.2rem,4.6vw,4rem)}
+#s6{height:100vh;height:100svh;background:radial-gradient(70% 80% at 70% 55%,#7E1A2C 0%,#5C0F1E 50%,#3A0812 100%);color:var(--cream)}
+#s6 h2{color:var(--mustard)}
+#s6 h2 em{color:var(--orange)}
+#s6 .eyebrow{background:rgba(255,255,255,.08);color:var(--mustard)}
+#s6 .art{width:min(62svh,38vw)}
+#s6 .cta{box-shadow:0 5px 0 #2c0610}
+#s6 .contact a{color:var(--cream)}
+#s6 .contact a:hover{color:var(--mustard)}
 .toggle{display:inline-flex;gap:4px;margin-top:.9em;background:#fff;border-radius:999px;padding:4px;box-shadow:0 6px 18px rgba(92,15,30,.1)}
 .toggle button{border:0;background:none;font-family:var(--head);font-weight:800;font-size:.92rem;color:var(--maroon);padding:.5em 1.1em;border-radius:999px;cursor:pointer;transition:background .45s cubic-bezier(.22,1,.36,1),color .45s}
 .toggle button.on{background:linear-gradient(135deg,var(--red),var(--orange));color:#fff}
@@ -172,7 +180,7 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
   .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:6px;padding:74px 5vw 14px;text-align:center;align-items:stretch}
   .flip .copy{order:0}
   .copy{align-self:start}
-  .art,#s5 .art{width:100%;height:100%;aspect-ratio:auto;min-height:0}
+  .art,#s6 .art{width:100%;height:100%;aspect-ratio:auto;min-height:0}
   .lead{margin-inline:auto;font-size:1rem;margin-top:.5em}
   .eyebrow{font-size:.72rem;margin-bottom:.5em}
   h1,h2{font-size:clamp(2rem,9vw,3rem)}
@@ -187,6 +195,7 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
   .ic{width:32px;height:32px}.ic svg{width:17px;height:17px}
   .contact{align-items:center;font-size:1rem}
   #s5 .stage{gap:8px;padding-bottom:62px}
+  #s6 .stage{padding-bottom:20px}
   .cards{gap:8px}
   .card{--w:30vw;padding:6px;border-radius:16px;gap:4px}
   .pimg{border-radius:11px}
@@ -545,6 +554,7 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
       <article class="card main" data-i="1">
         <div class="pimg"><svg viewBox="0 0 200 240" id="art5">
           <ellipse cx="100" cy="226" rx="70" ry="9" fill="url(#gShadow)"/>
+          <g id="restock" opacity="0"></g>
           <rect id="a5pack" class="anc" x="62" y="104" width="76" height="120"/>
         </svg></div>
         <b class="cname"></b>
@@ -556,12 +566,34 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
         <div class="crow"><span class="price"></span><a class="buy" target="_blank" rel="noopener">Order</a></div>
       </article>
     </div>
-    <div class="order-row">
-      <a class="btn cta" id="mainOrder" href="https://wa.me/923082759021?text=Hi%20Kaaram%20%26%20Co.%2C%20I%27d%20like%20to%20order%20chilli%20masala." target="_blank" rel="noopener">Order your masala</a>
+  </div>
+</section>
+
+<!-- ======= 6. Order ======= -->
+<section class="scene" id="s6">
+  <div class="stage">
+    <div class="copy">
+      <span class="eyebrow">Order</span>
+      <h2>Bring the fire <em>home.</em></h2>
+      <a class="btn cta" href="https://wa.me/923082759021?text=Hi%20Kaaram%20%26%20Co.%2C%20I%27d%20like%20to%20order%20chilli%20masala." target="_blank" rel="noopener">Order your masala</a>
       <div class="contact">
         <a href="tel:+923082759021"><i>✆</i>+923082759021</a>
         <a href="mailto:info@shahzadishaq.site"><i>✉</i>info@shahzadishaq.site</a>
       </div>
+      <p class="foot">© Kaaram &amp; Co. · Chilli masala made with care</p>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 400 400" id="art6">
+        <g data-depth=".45"><circle cx="200" cy="240" r="200" fill="url(#gGlowO)"/></g>
+        <g data-depth="1" fill="#FFC21A">
+          <circle class="twinkle" cx="60" cy="100" r="3"/><circle class="twinkle" cx="345" cy="80" r="2.5"/><circle class="twinkle" cx="360" cy="290" r="3"/><circle class="twinkle" cx="40" cy="300" r="2.5"/>
+        </g>
+        <ellipse cx="200" cy="382" rx="140" ry="20" fill="#1E0207" opacity=".6" filter="url(#blur6)"/>
+        <ellipse cx="200" cy="376" rx="132" ry="22" fill="#2E040C"/>
+        <ellipse cx="200" cy="368" rx="132" ry="20" fill="#7A1A2C"/>
+        <ellipse cx="200" cy="368" rx="132" ry="20" fill="none" stroke="#FFC21A" stroke-opacity=".45" stroke-width="2"/>
+        <rect id="a6pack" class="anc" x="125" y="170" width="150" height="200"/>
+      </svg>
     </div>
   </div>
 </section>
@@ -690,6 +722,7 @@ function pouchStatic(name){
 $('heroPacks').innerHTML = `<ellipse cx="545" cy="562" rx="70" ry="9" fill="url(#gShadow)"/>
   <g transform="translate(572 516) scale(.32)" filter="url(#ds)">${pouchStatic('Extra Hot Chilli')}</g>
   <g transform="translate(522 522) scale(.29)" filter="url(#ds)">${pouchStatic('Kashmiri Chilli')}</g>`;
+$('restock').innerHTML = `<g transform="translate(100 164) scale(.4615)" filter="url(#ds)">${pouchStatic('Kashmiri Chilli')}</g>`;
 document.querySelectorAll('.sidePack').forEach(svg => { svg.innerHTML = `<ellipse cx="100" cy="196" rx="62" ry="8" fill="url(#gShadow)"/><g transform="translate(100 124) scale(.5)" filter="url(#ds)">${pouchStatic('Kashmiri Chilli')}</g>`; });
 
 $('chilli').innerHTML = chilliSVG('main');
@@ -772,6 +805,10 @@ function S4(p){
   st.pour = clamp((p - .28) / .06) * (1 - clamp((p - .74) / .06));
   st.bubble = clamp((p - .42) / .1); return st;
 }
+function S6(){
+  const pk = packAt('a6pack');
+  const st = base(inPack(pk, { x: 1, y: -150 })); st.pk = pk; st.pkO = 1; st.open = 1; st.wave = 1; st.fill = .75; st.psh = 1; return st;
+}
 function S5(){
   const pk = packAt('a5pack');
   const st = base(inPack(pk, { x: 1, y: -150 })); st.pk = pk; st.pkO = 1; st.open = 1; st.wave = 1; st.fill = .75; st.psh = 0; return st;
@@ -788,15 +825,15 @@ function layout(y){
 }
 function state(Lo){
   const { y, maxScroll, pinStart, pinEnd, prog } = Lo;
-  const S = [() => S1(), () => S2(prog(1)), () => S3(prog(2)), () => S4(prog(3)), () => S5()];
-  for (let i = 0; i < 5; i++){
+  const S = [() => S1(), () => S2(prog(1)), () => S3(prog(2)), () => S4(prog(3)), () => S5(), () => S6()], N = S.length;
+  for (let i = 0; i < N; i++){
     if (y <= pinEnd(i)) return S[i]();
-    if (i < 4){
-      const a = pinEnd(i), b = i === 3 ? Math.max(a + 1, Math.min(pinStart(4), maxScroll)) : pinStart(i + 1);
+    if (i < N - 1){
+      const a = pinEnd(i), b = i === N - 2 ? Math.max(a + 1, Math.min(pinStart(N - 1), maxScroll)) : pinStart(i + 1);
       if (y < b) return L(S[i](), S[i + 1](), easeSine((y - a) / (b - a)));
     }
   }
-  return S[4]();
+  return S[N - 1]();
 }
 
 /* ---------- Rendering ---------- */
@@ -873,6 +910,8 @@ function sceneDetails(Lo){
   el.fill4.setAttribute('opacity', (.85 * ease((p4 - .3) / .42)).toFixed(3));
   el.steam4.setAttribute('opacity', (.45 + .55 * clamp((p4 - .36) / .22)).toFixed(3));
 
+  const ra = Lo.pinEnd(4), rb = Math.max(ra + 1, Math.min(Lo.pinStart(5), Lo.maxScroll));
+  $('restock').setAttribute('opacity', easeSine((Lo.y - ra) / (rb - ra) * 1.6 - .4).toFixed(3));
   const T = (NOW - introStart) / 1000;
   el.hint.style.opacity = (easeSine((T - 5.6) / .8) * (1 - clamp(Lo.y / 160))).toFixed(3);
 }
@@ -916,11 +955,11 @@ requestAnimationFrame(frame);
 /* ---------- Menu & nav ---------- */
 const links = $('links');
 $('menuBtn').addEventListener('click', () => links.classList.toggle('open'));
-const goAt = [0, .5, .9, .6, 1];
+const goAt = [0, .5, .9, .6, 0, 1];
 document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
   e.preventDefault(); links.classList.remove('open');
   const i = +a.dataset.go, Lo = layout(window.scrollY);
-  const top = i === 4 ? Lo.maxScroll : i === 0 ? 0 : Lo.pinStart(i) + (Lo.pinEnd(i) - Lo.pinStart(i)) * goAt[i];
+  const top = i === secs.length - 1 ? Lo.maxScroll : i === 0 ? 0 : Lo.pinStart(i) + (Lo.pinEnd(i) - Lo.pinStart(i)) * goAt[i];
   window.scrollTo({ top, behavior: 'smooth' });
 }));
 
@@ -936,7 +975,7 @@ function setVariant(v){
     c.querySelector('.price').textContent = V.prices[i];
     c.querySelector('.buy').href = 'https://wa.me/923082759021?text=' + encodeURIComponent(`Hi Kaaram & Co., I'd like to order ${V.name} (${SIZES[i]}).`);
   });
-  document.querySelectorAll('.sidePack .pname, #pkFront .pname').forEach(t => t.textContent = V.name);
+  document.querySelectorAll('.sidePack .pname, #pkFront .pname, #restock .pname').forEach(t => t.textContent = V.name);
 }
 document.querySelectorAll('#variant button').forEach(b => b.addEventListener('click', () => setVariant(b.dataset.v)));
 setVariant('k');
