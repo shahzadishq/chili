@@ -60,13 +60,16 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
 #s3 h2 em{color:#FF8A2A}
 #s3 .lead{opacity:.75}
 #s3 .eyebrow{background:rgba(255,255,255,.08);color:var(--mustard)}
-#s4{height:300vh;background:radial-gradient(90% 80% at 30% 40%,#FFE2CF 0%,#FFC9AA 60%,#F7B08C 100%)}
+#s4{height:300vh;background:radial-gradient(90% 85% at 50% 40%,#FFFFFF 0%,#FFF1EF 50%,#FFD9D4 100%)}
 #s5{height:100vh;height:100svh;background:radial-gradient(90% 85% at 50% 45%,#FFFFFF 0%,#FFF3F1 50%,#FFDCD8 100%)}
 #s5 .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;text-align:center;gap:1.4vh;padding-bottom:22px}
 #s5 h2{font-size:clamp(2.2rem,4.6vw,4rem)}
 #s4 .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;text-align:center;gap:1.2vh;padding-bottom:70px}
-#s4 h2{font-size:clamp(2rem,4.2vw,3.8rem)}
-#s4 .art{width:min(92vw,calc((100svh - 380px) * 1.5));aspect-ratio:3/2;min-height:0}
+#s4 h2{font-size:clamp(2rem,4.4vw,4rem);line-height:1.02}
+#s4 h2 em{color:#FF6A1A}
+.ital{display:block;font-family:var(--head);font-style:italic;font-weight:800;color:#E5251D;font-size:1rem;margin-bottom:.35em}
+.sub{margin-top:.6em;font-size:clamp(.95rem,1.2vw,1.1rem);opacity:.7}
+#s4 .art{width:min(1100px,90vw,calc((100svh - 450px) * 2.38));aspect-ratio:1000/420;min-height:0}
 #s4 .after{display:flex;flex-direction:column;align-items:center;gap:.8em}
 #s4 .after .lead{margin-top:0;max-width:44ch}
 .site-foot{position:relative;z-index:3;background:linear-gradient(180deg,#2A0710 0%,#1A040A 100%);color:#F6E6D6;padding:56px 6vw 26px}
@@ -219,7 +222,8 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
   #s5 .stage{gap:8px;padding-bottom:62px}
   #s4 .stage{grid-template-rows:auto minmax(0,1fr) auto;gap:6px;padding-bottom:70px}
   #s4 .art{width:100%;height:100%;aspect-ratio:auto}
-  #s4 .after .lead{display:none}
+  #s4 h2{font-size:clamp(1.9rem,8.4vw,2.8rem)}
+  .dbr{display:none}
   .site-foot{padding:46px 7vw 80px;text-align:center}
   .fgrid{grid-template-columns:1fr;gap:28px}
   .ftext{margin-inline:auto}
@@ -496,131 +500,108 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
 <section class="scene" id="s4">
   <div class="stage">
     <div class="copy">
-      <span class="eyebrow">Kitchen</span>
-      <h2>Straight from the pack <em>to your kadai.</em></h2>
+      <span class="ital">in your kitchen</span>
+      <h2>Straight from the pack<br class="dbr"> to your <em>kadai.</em></h2>
+      <p class="sub">One spoon and the whole house knows who's cooking.</p>
     </div>
     <div class="art">
-      <svg viewBox="-150 0 900 600" id="art4" preserveAspectRatio="xMidYMid meet">
+      <svg viewBox="0 0 1000 420" id="art4" preserveAspectRatio="xMidYMid meet">
         <defs>
-          <pattern id="tiles4" width="60" height="30" patternUnits="userSpaceOnUse">
-            <rect width="60" height="30" fill="#FFF6EA"/>
-            <path d="M0 .75H60M0 15.75H60M.75 0V15M30.75 15V30" stroke="#EBD5BD" stroke-width="1.5"/>
-          </pattern>
-          <radialGradient id="wallLight" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#FFE0C4" stop-opacity="0"/><stop offset="1" stop-color="#C98A63" stop-opacity=".35"/></radialGradient>
-          <linearGradient id="gGranite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B5157"/><stop offset="1" stop-color="#342D33"/></linearGradient>
-          <linearGradient id="gCab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A3524"/><stop offset="1" stop-color="#5E1E14"/></linearGradient>
-          <linearGradient id="gHob" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4550"/><stop offset="1" stop-color="#1F1C22"/></linearGradient>
+          <clipPath id="panel4"><rect x="0" y="0" width="1000" height="420" rx="30"/></clipPath>
+          <linearGradient id="gWall4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFF1EC"/></linearGradient>
+          <linearGradient id="gWood4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D08A4E"/><stop offset="1" stop-color="#A9662F"/></linearGradient>
+          <linearGradient id="gHood4" x1="0" x2="1"><stop offset="0" stop-color="#9FB2C2"/><stop offset=".35" stop-color="#C9D6E1"/><stop offset=".7" stop-color="#B3C3D1"/><stop offset="1" stop-color="#93A6B6"/></linearGradient>
           <linearGradient id="gKadai" x1="0" x2="1"><stop offset="0" stop-color="#16141A"/><stop offset=".3" stop-color="#4D4855"/><stop offset=".55" stop-color="#2A262E"/><stop offset="1" stop-color="#121014"/></linearGradient>
           <radialGradient id="gCurry" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#F06A2A"/><stop offset=".6" stop-color="#C9301A"/><stop offset="1" stop-color="#8A1610"/></radialGradient>
-          <linearGradient id="gFlame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3A6BFF"/><stop offset=".35" stop-color="#7FA8FF"/><stop offset=".55" stop-color="#FFB347"/><stop offset="1" stop-color="#FF6A1A" stop-opacity=".2"/></linearGradient>
+          <linearGradient id="gFlame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3A6BFF"/><stop offset=".4" stop-color="#7FA8FF"/><stop offset=".6" stop-color="#FFB347"/><stop offset="1" stop-color="#FF6A1A" stop-opacity=".2"/></linearGradient>
           <radialGradient id="gTom" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#FF7A5A"/><stop offset=".55" stop-color="#E02A1C"/><stop offset="1" stop-color="#8E0E0A"/></radialGradient>
-          <radialGradient id="gOnion" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#F7C2D8"/><stop offset=".6" stop-color="#B84A7E"/><stop offset="1" stop-color="#6E1E48"/></radialGradient>
-          <radialGradient id="gGarlic" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E1D6C4"/></radialGradient>
-          <linearGradient id="gGlass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".3" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/></linearGradient>
+          <radialGradient id="gOnion" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#E7A6D8"/><stop offset=".6" stop-color="#9B3FA0"/><stop offset="1" stop-color="#5E1E66"/></radialGradient>
         </defs>
-        <!-- wall -->
-        <g data-depth=".15">
-          <rect x="-140" y="10" width="880" height="470" rx="30" fill="url(#tiles4)"/>
-          <rect x="-140" y="10" width="880" height="470" rx="30" fill="url(#wallLight)"/>
-        </g>
-        <!-- ladles -->
-        <g data-depth=".35" filter="url(#dsSoft)">
-          <rect x="34" y="84" width="170" height="7" rx="3.5" fill="url(#gSteel)"/>
-          <g stroke="url(#gSteel)" stroke-width="5" stroke-linecap="round" fill="none">
-            <path d="M62 90 V150"/><path d="M102 90 V160"/><path d="M142 90 V146"/><path d="M180 90 V140"/>
+        <rect x="0" y="0" width="1000" height="420" rx="30" fill="#fff" filter="url(#ds)"/>
+        <g clip-path="url(#panel4)">
+          <rect x="0" y="0" width="1000" height="420" fill="url(#gWall4)"/>
+          <!-- spice shelf -->
+          <g data-depth=".25">
+            <rect x="96" y="94" width="214" height="9" rx="4" fill="#C98A52"/>
+            <rect x="96" y="94" width="214" height="3" rx="1.5" fill="#E2AE78"/>
+            <g><rect x="108" y="58" width="30" height="36" rx="6" fill="#fff" stroke="#E8DCD6" stroke-width="1.5"/>
+          <rect x="111" y="70" width="24" height="21" rx="4" fill="#F2B315"/>
+          <rect x="106" y="52" width="34" height="9" rx="3" fill="#E5251D"/>
+          <rect x="113" y="62" width="4" height="28" rx="2" fill="#fff" opacity=".7"/></g><g><rect x="148" y="58" width="30" height="36" rx="6" fill="#fff" stroke="#E8DCD6" stroke-width="1.5"/>
+          <rect x="151" y="70" width="24" height="21" rx="4" fill="#D8281C"/>
+          <rect x="146" y="52" width="34" height="9" rx="3" fill="#F29A1A"/>
+          <rect x="153" y="62" width="4" height="28" rx="2" fill="#fff" opacity=".7"/></g><g><rect x="188" y="58" width="30" height="36" rx="6" fill="#fff" stroke="#E8DCD6" stroke-width="1.5"/>
+          <rect x="191" y="70" width="24" height="21" rx="4" fill="#6F9E36"/>
+          <rect x="186" y="52" width="34" height="9" rx="3" fill="#3E7A2E"/>
+          <rect x="193" y="62" width="4" height="28" rx="2" fill="#fff" opacity=".7"/></g><g><rect x="228" y="58" width="30" height="36" rx="6" fill="#fff" stroke="#E8DCD6" stroke-width="1.5"/>
+          <rect x="231" y="70" width="24" height="21" rx="4" fill="#8A5228"/>
+          <rect x="226" y="52" width="34" height="9" rx="3" fill="#5C0F1E"/>
+          <rect x="233" y="62" width="4" height="28" rx="2" fill="#fff" opacity=".7"/></g><g><rect x="268" y="58" width="30" height="36" rx="6" fill="#fff" stroke="#E8DCD6" stroke-width="1.5"/>
+          <rect x="271" y="70" width="24" height="21" rx="4" fill="#F07A2A"/>
+          <rect x="266" y="52" width="34" height="9" rx="3" fill="#C9A23A"/>
+          <rect x="273" y="62" width="4" height="28" rx="2" fill="#fff" opacity=".7"/></g>
           </g>
-          <ellipse cx="62" cy="160" rx="14" ry="11" fill="url(#gSteel)"/>
-          <rect x="92" y="158" width="20" height="30" rx="6" fill="url(#gSteel)"/>
-          <g fill="#8A9099"><circle cx="98" cy="166" r="2"/><circle cx="106" cy="166" r="2"/><circle cx="98" cy="176" r="2"/><circle cx="106" cy="176" r="2"/></g>
-          <ellipse cx="142" cy="156" rx="11" ry="9" fill="url(#gSteel)"/>
-          <path d="M172 140 h16 l-3 22 a5 5 0 0 1 -10 0 z" fill="#8B4A2B"/>
-        </g>
-        <!-- spice shelf -->
-        <g data-depth=".3">
+          <!-- hood -->
+          <g data-depth=".12">
+            <rect x="468" y="-4" width="64" height="76" fill="url(#gHood4)"/>
+            <path d="M396 142 L438 70 H562 L604 142 Z" fill="url(#gHood4)"/>
+            <path d="M438 70 H562 L566 78 H434 Z" fill="#fff" opacity=".5"/>
+            <rect x="390" y="140" width="220" height="10" rx="4" fill="#8497A8"/>
+          </g>
+          <!-- pipes on the right wall -->
+          <g data-depth=".2" fill="none" stroke="#A9B6C2" stroke-width="9" stroke-linecap="round">
+            <path d="M790 70 H905"/><path d="M812 70 V150"/><path d="M880 70 V176"/>
+          </g>
+          <g data-depth=".2"><circle cx="812" cy="96" r="12" fill="#fff" stroke="#A9B6C2" stroke-width="5"/><circle cx="880" cy="122" r="12" fill="#fff" stroke="#A9B6C2" stroke-width="5"/><circle cx="880" cy="182" r="7" fill="#8497A8"/></g>
+          <!-- steam -->
+          <g id="steam4" opacity=".45" filter="url(#blur2)">
+            <g class="steam" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round">
+              <path d="M466 240 q-14 -22 0 -44 q14 -22 0 -44"/><path d="M502 236 q-14 -22 0 -44 q14 -22 0 -44"/>
+              <path d="M538 240 q-14 -22 0 -44 q14 -22 0 -44"/><path d="M484 242 q14 -22 0 -44 q-14 -22 0 -44"/>
+            </g>
+          </g>
+          <!-- counter -->
+          <rect x="0" y="300" width="1000" height="18" fill="#E2A86C"/>
+          <rect x="0" y="300" width="1000" height="3" fill="#fff" opacity=".35"/>
+          <rect x="0" y="318" width="1000" height="102" fill="url(#gWood4)"/>
+          <circle cx="470" cy="362" r="9" fill="#3A3036"/><circle cx="530" cy="362" r="9" fill="#3A3036"/>
+          <!-- cutting board + vegetables -->
+          <g filter="url(#dsSoft)">
+            <rect x="148" y="290" width="196" height="12" rx="6" fill="#EAC48E"/>
+            <circle cx="182" cy="276" r="15" fill="url(#gTom)"/><path d="M182 262 l-6 -2 4 4 -6 3 6 0 2 5 1 -5 6 0 -5 -3 4 -4 z" fill="#3E8A2E"/>
+            <circle cx="214" cy="279" r="12" fill="url(#gTom)"/>
+            <circle cx="246" cy="276" r="15" fill="url(#gOnion)"/><path d="M246 261 q3 -8 8 -10" stroke="#6E2A72" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <g><ellipse cx="284" cy="284" rx="12" ry="7" fill="#5FA83A"/><ellipse cx="284" cy="284" rx="8" ry="4.5" fill="#CDEB9B"/></g>
+            <g><ellipse cx="312" cy="285" rx="11" ry="6.5" fill="#5FA83A"/><ellipse cx="312" cy="285" rx="7" ry="4" fill="#CDEB9B"/></g>
+          </g>
+          <!-- stove + kadai -->
+          <rect x="398" y="290" width="204" height="12" rx="5" fill="#2E2A33"/>
+          <g class="fire"><path d="M430 292 Q437 268 444 292 Z" fill="url(#gFlame)"/><path d="M556 292 Q563 268 570 292 Z" fill="url(#gFlame)"/></g>
           <g filter="url(#ds)">
-            <rect x="28" y="262" width="184" height="12" rx="4" fill="#9A5530"/>
-            <rect x="28" y="262" width="184" height="4" rx="2" fill="#C47C4E"/>
+            <path d="M412 262 q-28 -8 -32 10 q14 6 30 -2" stroke="#1E1B22" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <path d="M588 262 q28 -8 32 10 q-14 6 -30 -2" stroke="#1E1B22" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <path d="M414 262 Q500 334 586 262 Z" fill="url(#gKadai)"/>
           </g>
-          <g id="jars"></g>
+          <ellipse cx="500" cy="262" rx="88" ry="12" fill="#5A5562"/>
+          <ellipse cx="500" cy="264" rx="80" ry="8.5" fill="url(#gCurry)"/>
+          <ellipse id="fill4" cx="500" cy="264" rx="80" ry="8.5" fill="#8E0D0A" opacity="0"/>
+          <g fill="#FFB347" opacity=".75"><ellipse cx="472" cy="263" rx="7" ry="2"/><ellipse cx="528" cy="266" rx="5" ry="1.6"/></g>
+          <g fill="#5FA83A"><circle cx="486" cy="266" r="1.8"/><circle cx="516" cy="261" r="1.6"/><circle cx="540" cy="264" r="1.8"/></g>
+          <g fill="#FFD2A6"><circle class="bub" cx="490" cy="264" r="2.5"/><circle class="bub" cx="520" cy="265" r="2"/><circle class="bub" cx="505" cy="262" r="1.8"/></g>
+          <path d="M520 266 L586 196" stroke="#9AA6B2" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="586" cy="196" r="5" fill="#7E8A96"/>
         </g>
-        <!-- chimney hood -->
-        <g data-depth=".12" filter="url(#ds)">
-          <rect x="226" y="-6" width="78" height="120" fill="url(#gSteel)"/>
-          <path d="M164 192 L200 108 H330 L366 192 Z" fill="url(#gSteel)"/>
-          <path d="M200 108 H330 L334 118 H196 Z" fill="#fff" opacity=".35"/>
-          <rect x="158" y="190" width="214" height="13" rx="4" fill="#6E757E"/>
-          <rect x="180" y="202" width="40" height="4" rx="2" fill="#FFE9B0"/><rect x="310" y="202" width="40" height="4" rx="2" fill="#FFE9B0"/>
-        </g>
-        <path d="M180 206 L120 400 H380 L350 206 Z" fill="#FFF1C4" opacity=".14"/>
-        <!-- counter -->
-        <rect x="-150" y="478" width="900" height="122" rx="0" fill="url(#gCab)"/>
-        <path d="M0 494 V600 M150 494 V600 M300 494 V600 M450 494 V600 M600 494 V600" stroke="#4A160E" stroke-width="2.5"/>
-        <rect x="128" y="530" width="12" height="34" rx="6" fill="#D9A55A"/><rect x="160" y="530" width="12" height="34" rx="6" fill="#D9A55A"/>
-        <rect x="428" y="530" width="12" height="34" rx="6" fill="#D9A55A"/><rect x="460" y="530" width="12" height="34" rx="6" fill="#D9A55A"/>
-        <rect x="-150" y="460" width="900" height="22" rx="6" fill="url(#gGranite)"/>
-        <rect x="-150" y="460" width="900" height="3" fill="#fff" opacity=".22"/>
-        <!-- hob -->
-        <rect x="92" y="438" width="316" height="26" rx="9" fill="url(#gHob)" filter="url(#dsSoft)"/>
-        <rect x="100" y="441" width="300" height="3" rx="1.5" fill="#fff" opacity=".18"/>
-        <circle cx="120" cy="452" r="7" fill="#C9CED4"/><circle cx="380" cy="452" r="7" fill="#C9CED4"/>
-        <g class="fire" opacity=".95">
-          <path d="M150 446 Q158 404 168 446 Z" fill="url(#gFlame)"/>
-          <path d="M172 446 Q180 412 190 446 Z" fill="url(#gFlame)"/>
-          <path d="M310 446 Q320 412 328 446 Z" fill="url(#gFlame)"/>
-          <path d="M332 446 Q342 404 350 446 Z" fill="url(#gFlame)"/>
-        </g>
-        <!-- kadai -->
-        <g filter="url(#ds)">
-          <path d="M116 392 q-36 -10 -40 12 q18 8 38 -2" stroke="#1E1B22" stroke-width="10" fill="none" stroke-linecap="round"/>
-          <path d="M384 392 q36 -10 40 12 q-18 8 -38 -2" stroke="#1E1B22" stroke-width="10" fill="none" stroke-linecap="round"/>
-          <path d="M120 392 Q250 520 380 392 Z" fill="url(#gKadai)"/>
-        </g>
-        <path d="M150 414 Q200 452 244 456" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".18"/>
-        <ellipse cx="250" cy="392" rx="132" ry="17" fill="#5A5562"/>
-        <ellipse cx="250" cy="394" rx="122" ry="12.5" fill="url(#gCurry)"/>
-        <ellipse id="fill4" cx="250" cy="394" rx="122" ry="12.5" fill="#8E0D0A" opacity="0"/>
-        <g fill="#FFB347" opacity=".75"><ellipse cx="205" cy="392" rx="9" ry="2.5"/><ellipse cx="290" cy="397" rx="7" ry="2"/><ellipse cx="248" cy="389" rx="5" ry="1.6"/></g>
-        <g fill="#5FA83A"><circle cx="222" cy="397" r="2"/><circle cx="270" cy="391" r="1.8"/><circle cx="305" cy="393" r="2"/><circle cx="190" cy="395" r="1.6"/></g>
-        <g fill="#FFD2A6"><circle class="bub" cx="232" cy="394" r="3"/><circle class="bub" cx="276" cy="396" r="2.5"/><circle class="bub" cx="256" cy="391" r="2"/></g>
-        <g id="steam4" opacity=".45" filter="url(#blur2)">
-          <g class="steam" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round">
-            <path d="M200 370 q-16 -24 0 -48 q16 -24 0 -48"/>
-            <path d="M244 366 q-16 -24 0 -48 q16 -24 0 -48"/>
-            <path d="M286 370 q-16 -24 0 -48 q16 -24 0 -48"/>
-            <path d="M226 372 q16 -24 0 -48 q-16 -24 0 -48"/>
-          </g>
-        </g>
-        <!-- vegetables -->
-        <g id="veg" transform="translate(-540 0)"></g>
-        <!-- ladle in the kadai -->
-        <path d="M322 394 L398 326" stroke="url(#gSteel)" stroke-width="7" stroke-linecap="round"/>
-        <circle cx="398" cy="326" r="5" fill="#8A9099"/>
-        <!-- right-side window -->
-        <g data-depth=".25" filter="url(#dsSoft)">
-          <rect x="606" y="66" width="122" height="150" rx="14" fill="#BFE7F6" stroke="#fff" stroke-width="9"/>
-          <circle cx="690" cy="104" r="16" fill="#FFD24A"/>
-          <path d="M606 180 Q640 160 667 176 T728 168 V216 H606 Z" fill="#8FCB72" opacity=".8"/>
-          <path d="M667 66 V216 M606 140 H728" stroke="#fff" stroke-width="6"/>
-          <rect x="596" y="214" width="142" height="10" rx="4" fill="#C47C4E"/>
-        </g>
-        <!-- small herb pot on the counter (right) -->
-        <g filter="url(#dsSoft)">
-          <path d="M650 462 L656 420 H704 L710 462 Z" fill="url(#gTerra)"/>
-          <rect x="652" y="414" width="56" height="10" rx="3" fill="url(#gTerraRim)"/>
-          <g fill="url(#gLeaf)"><ellipse cx="668" cy="398" rx="8" ry="20" transform="rotate(-22 668 398)"/><ellipse cx="682" cy="392" rx="8" ry="24"/><ellipse cx="696" cy="400" rx="8" ry="19" transform="rotate(24 696 400)"/></g>
-        </g>
-        <rect id="a4pack" class="anc" x="380" y="70" width="160" height="210"/>
-        <rect id="a4rest" class="anc" x="460" y="270" width="148" height="192"/>
-        <rect id="a4mouth" class="anc" x="246" y="386" width="8" height="8"/>
+        <g id="veg" display="none"></g><g id="jars" display="none"></g>
+        <rect id="a4pack" class="anc" x="612" y="85" width="136" height="170"/>
+        <rect id="a4rest" class="anc" x="692" y="129" width="136" height="170"/>
+        <rect id="a4mouth" class="anc" x="496" y="260" width="8" height="8"/>
       </svg>
     </div>
     <div class="after">
-      <p class="lead">One spoon turns a simple tarka into the dinner everyone remembers.</p>
       <a class="btn" href="#s5" data-go="3">Order your masala →</a>
     </div>
   </div>
 </section>
-
 </main>
 
 <footer class="site-foot" id="foot">
@@ -1071,7 +1052,7 @@ document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', 
 
 /* Kitchen scene: wide on laptops, square crop on phones */
 const mqK = window.matchMedia('(max-width: 820px)');
-const setKitchenView = () => $('art4').setAttribute('viewBox', mqK.matches ? '0 0 600 600' : '-150 0 900 600');
+const setKitchenView = () => $('art4').setAttribute('viewBox', mqK.matches ? '360 0 500 420' : '0 0 1000 420');
 setKitchenView(); mqK.addEventListener ? mqK.addEventListener('change', setKitchenView) : mqK.addListener(setKitchenView);
 
 /* ---------- Pick your pack ---------- */
