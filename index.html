@@ -64,13 +64,14 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
 #s5{height:100vh;height:100svh;background:radial-gradient(90% 85% at 50% 45%,#FFFFFF 0%,#FFF3F1 50%,#FFDCD8 100%)}
 #s5 .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;text-align:center;gap:1.4vh;padding-bottom:22px}
 #s5 h2{font-size:clamp(2.2rem,4.6vw,4rem)}
-#s4 .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;text-align:center;gap:1.2vh;padding-bottom:70px}
+#s4 .stage{grid-template-columns:1fr;grid-template-rows:auto auto auto;align-content:center;justify-items:center;text-align:center;gap:18px;padding-bottom:56px}
 #s4 h2{font-size:clamp(1.9rem,3.4vw,3.3rem);line-height:1.02}
 #s4 h2 em{color:#FF6A1A}
+@media (min-width:1100px){ #s4 .dbr{display:none} }
 .ital{display:block;font-family:var(--head);font-style:italic;font-weight:800;color:#E5251D;font-size:1rem;margin-bottom:.35em}
 .sub{margin-top:.6em;font-size:clamp(.95rem,1.2vw,1.1rem);opacity:.7}
-#s4 .art{height:min(500px,calc(100svh - 360px));width:auto;max-width:92vw;aspect-ratio:2/1;min-height:0}
-#s4 .after{display:flex;flex-direction:column;align-items:center;gap:.8em}
+#s4 .art{height:min(500px,calc(100svh - 340px));width:auto;max-width:92vw;aspect-ratio:2/1;min-height:0}
+#s4 .after{margin-top:6px;display:flex;flex-direction:column;align-items:center;gap:.8em}
 #s4 .after .lead{margin-top:0;max-width:44ch}
 .site-foot{position:relative;z-index:3;background:linear-gradient(180deg,#2A0710 0%,#1A040A 100%);color:#F6E6D6;padding:56px 6vw 26px}
 .torn{position:absolute;left:0;top:-58px;width:100%;height:60px;display:block}
@@ -220,8 +221,10 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
   .ic{width:32px;height:32px}.ic svg{width:17px;height:17px}
   .contact{align-items:center;font-size:1rem}
   #s5 .stage{gap:8px;padding-bottom:62px}
-  #s4 .stage{grid-template-rows:auto minmax(0,1fr) auto;gap:6px;padding-bottom:70px}
-  #s4 .art{width:100%;height:100%;max-width:none;aspect-ratio:auto}
+  #s4 .stage{grid-template-rows:auto auto auto;align-content:center;gap:16px;padding-bottom:70px}
+  #s4 .art{width:100%;height:auto !important;max-width:none;aspect-ratio:560/520;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(92,15,30,.15)}
+  #s1 .stage{grid-template-rows:auto auto;align-content:center;gap:3vh;padding-bottom:70px}
+  #s1 .art{height:min(52svh,94vw);width:100%}
   #s4 h2{font-size:clamp(1.9rem,8.4vw,2.8rem)}
   .dbr{display:none}
   .site-foot{padding:46px 7vw 80px;text-align:center}
@@ -245,7 +248,7 @@ h1 em,h2 em{font-style:normal;color:var(--red)}
   .hint{bottom:64px}
   .mbr{display:inline}
 }
-@media (max-width:820px) and (max-height:700px){ .lead{display:none} #s4 .sub{display:none} .points li:nth-child(n){font-size:.88rem} }
+@media (max-width:820px) and (max-height:700px){ .lead{display:none} #s4 .sub{display:none} .hint{display:none} .points li:nth-child(n){font-size:.88rem} }
 </style>
 </head>
 <body>
@@ -908,7 +911,8 @@ function render(st){
   if (st.bubble > .005 && onScreen){
     const f = ff, fx = ch.x + f.x, fy = ch.y + f.y;
     const bw = b.offsetWidth, bh = b.offsetHeight;
-    const x = clamp(fx + 12, 8, window.innerWidth - bw - 8), yy = Math.max(70, fy - bh - 70 * ch.s);
+    const panelTop = $('art4').getBoundingClientRect().top + 8;
+    const x = clamp(fx + 18 * ch.s, 8, window.innerWidth - bw - 8), yy = Math.max(70, panelTop, fy - bh - 26 * ch.s);
     b.style.transform = `translate(${x}px, ${yy}px) scale(${(.7 + .3 * easeOutCubic(st.bubble)).toFixed(3)})`;
     b.style.transformOrigin = '24px 100%';
     b.style.opacity = st.bubble.toFixed(3);
@@ -1052,8 +1056,17 @@ document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', 
 
 /* Kitchen scene: wide on laptops, square crop on phones */
 const mqK = window.matchMedia('(max-width: 820px)');
-const setKitchenView = () => $('art4').setAttribute('viewBox', mqK.matches ? '370 -80 500 500' : '0 -80 1000 500');
-setKitchenView(); mqK.addEventListener ? mqK.addEventListener('change', setKitchenView) : mqK.addListener(setKitchenView);
+const setKitchenView = () => $('art4').setAttribute('viewBox', mqK.matches ? '330 -80 560 520' : '0 -80 1000 500');
+function fitKitchen(){
+  const st = document.querySelector('#s4 .stage'), art = document.querySelector('#s4 .art');
+  if (mqK.matches){ art.style.height = ''; return; }
+  const cs = getComputedStyle(st), gap = parseFloat(cs.rowGap) || 0;
+  const used = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + st.querySelector('.copy').offsetHeight + st.querySelector('.after').offsetHeight + gap * 2 + 6;
+  art.style.height = Math.round(clamp(st.clientHeight - used, 220, 500)) + 'px';
+}
+const onKitchenResize = () => { setKitchenView(); fitKitchen(); };
+onKitchenResize(); window.addEventListener('resize', onKitchenResize);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitKitchen);
 
 /* ---------- Pick your pack ---------- */
 const VAR = { k: { name: 'Kashmiri Chilli', prices: ['Rs 250', 'Rs 550', 'Rs 990'] }, h: { name: 'Extra Hot Chilli', prices: ['Rs 220', 'Rs 490', 'Rs 890'] } };
